@@ -1,0 +1,13 @@
+Copyright (c) 2026 Erfan Sharaf. All rights reserved.
+
+This website, including its source code, visual design, animations, texts and
+photographs, is the exclusive property of Erfan Sharaf.
+
+No part of it may be copied, reproduced, modified, republished, uploaded,
+transmitted or distributed in any form or by any means, in whole or in part,
+without the prior written permission of the copyright holder.
+
+Photographs: (c) Erfan Sharaf. All rights reserved.
+
+Third-party software: three.js (MIT License, Copyright 2010-2021 three.js
+authors), included unmodified in three.min.js with its own licence notice.
